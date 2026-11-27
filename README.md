@@ -31,3 +31,9 @@
 ## 制板预览示例
 
 <img src="./001-冈部伦太郎-背面SG001直板手机版/LabMem001-Okabe-Rintaro-SG001-双面制板预览.png" alt="001 冈部伦太郎收藏卡正反面制板预览" width="560">
+
+## 主题与许可
+
+本项目基于 `observer0703` 的 **Kurisu ENIG PCB Art** 工程修改。上游以《命运石之门》（STEINS;GATE）的牧濑红莉栖为主题，本项目在其双面 PCB 设计基础上调整了卡面图案和版式，并加入其他角色版本。[上游项目](https://github.com/observer0703/-kurisu-enig-pcb/tree/main/kurisu-enig-pcb)
+
+上游项目与本仓库目前均未声明统一许可证。原作角色、作品标识及第三方素材的相关权利归各自权利人。再分发或商用前，请向相应权利人确认许可。[上游许可说明](https://github.com/observer0703/-kurisu-enig-pcb/blob/main/kurisu-enig-pcb/README.md#主题与许可)
