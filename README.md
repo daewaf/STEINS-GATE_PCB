@@ -2,11 +2,25 @@
 
 这是以《命运石之门》（STEINS;GATE）为主题的同人 PCB 收藏卡项目，包含四款双面装饰卡。可以查看正反面图案，用嘉立创 EDA 专业版编辑工程，或用现成的 Gerber 压缩包制作裸板。
 
-## 牧濑红莉栖渲染图
+## 收藏卡渲染图
 
-<img src="https://raw.githubusercontent.com/daewaf/STEINS-GATE_PCB/main/assets/kurisu-preview.jpg" alt="牧濑红莉栖收藏卡正反面渲染图" width="420">
+| 001 冈部伦太郎 | 002 椎名真由理 |
+| :---: | :---: |
+| <a href="./001-冈部伦太郎-背面SG001直板手机版/LabMem001-Okabe-Rintaro-SG001-渲染图.png"><img src="https://raw.githubusercontent.com/daewaf/STEINS-GATE_PCB/main/assets/okabe-preview.jpg" alt="001 冈部伦太郎收藏卡渲染图" width="360"></a> | <a href="./002-椎名真由理-星屑握手-触星与电话微波炉版/LabMem002-Shiina-Mayuri-Stardust-StarPhonewave-渲染图.png"><img src="https://raw.githubusercontent.com/daewaf/STEINS-GATE_PCB/main/assets/mayuri-preview.jpg" alt="002 椎名真由理收藏卡渲染图" width="360"></a> |
 
-[查看牧濑红莉栖渲染原图](./004-牧濑红莉栖-背面四项文字对齐版/LabMem004-Makise-Kurisu-SERN-HeaderGrid-渲染图.png)
+| 004 牧濑红莉栖 | 008 阿万音铃羽 |
+| :---: | :---: |
+| <a href="./004-牧濑红莉栖-背面四项文字对齐版/LabMem004-Makise-Kurisu-SERN-HeaderGrid-渲染图.png"><img src="https://raw.githubusercontent.com/daewaf/STEINS-GATE_PCB/main/assets/kurisu-preview.jpg" alt="004 牧濑红莉栖收藏卡渲染图" width="360"></a> | <a href="./008-阿万音铃羽-广播会馆屋顶-自行车与IBN版/LabMem008-Amane-Suzuha-RadioKaikan-BikeIBN-渲染图.png"><img src="https://raw.githubusercontent.com/daewaf/STEINS-GATE_PCB/main/assets/suzuha-preview.jpg" alt="008 阿万音铃羽收藏卡渲染图" width="360"></a> |
+
+## PCB 双面制板预览
+
+| 001 冈部伦太郎 | 002 椎名真由理 |
+| :---: | :---: |
+| <a href="./001-冈部伦太郎-背面SG001直板手机版/LabMem001-Okabe-Rintaro-SG001-双面制板预览.png"><img src="https://raw.githubusercontent.com/daewaf/STEINS-GATE_PCB/main/assets/okabe-pcb.jpg" alt="001 冈部伦太郎PCB 正反面制板预览" width="360"></a> | <a href="./002-椎名真由理-星屑握手-触星与电话微波炉版/LabMem002-Shiina-Mayuri-Stardust-StarPhonewave-双面制板预览.png"><img src="https://raw.githubusercontent.com/daewaf/STEINS-GATE_PCB/main/assets/mayuri-pcb.jpg" alt="002 椎名真由理PCB 正反面制板预览" width="360"></a> |
+
+| 004 牧濑红莉栖 | 008 阿万音铃羽 |
+| :---: | :---: |
+| <a href="./004-牧濑红莉栖-背面四项文字对齐版/LabMem004-Makise-Kurisu-SERN-HeaderGrid-双面制板预览.png"><img src="https://raw.githubusercontent.com/daewaf/STEINS-GATE_PCB/main/assets/kurisu-pcb.jpg" alt="004 牧濑红莉栖PCB 正反面制板预览" width="360"></a> | <a href="./008-阿万音铃羽-广播会馆屋顶-自行车与IBN版/LabMem008-Amane-Suzuha-RadioKaikan-BikeIBN-双面制板预览.png"><img src="https://raw.githubusercontent.com/daewaf/STEINS-GATE_PCB/main/assets/suzuha-pcb.jpg" alt="008 阿万音铃羽PCB 正反面制板预览" width="360"></a> |
 
 ## 卡片与文件
 
