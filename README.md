@@ -2,6 +2,16 @@
 
 这是以《命运石之门》（STEINS;GATE）为主题的同人 PCB 收藏卡项目，包含四款双面装饰卡。可以查看正反面图案，用嘉立创 EDA 专业版编辑工程，或用现成的 Gerber 压缩包制作裸板。
 
+## 收藏卡渲染图
+
+| 001 冈部伦太郎 | 002 椎名真由理 |
+| :---: | :---: |
+| <img src="./001-冈部伦太郎-背面SG001直板手机版/LabMem001-Okabe-Rintaro-SG001-渲染图.png" alt="001 冈部伦太郎收藏卡渲染图" width="360"> | <img src="./002-椎名真由理-星屑握手-触星与电话微波炉版/LabMem002-Shiina-Mayuri-Stardust-StarPhonewave-渲染图.png" alt="002 椎名真由理收藏卡渲染图" width="360"> |
+
+| 004 牧濑红莉栖 | 008 阿万音铃羽 |
+| :---: | :---: |
+| <img src="./004-牧濑红莉栖-背面四项文字对齐版/LabMem004-Makise-Kurisu-SERN-HeaderGrid-渲染图.png" alt="004 牧濑红莉栖收藏卡渲染图" width="360"> | <img src="./008-阿万音铃羽-广播会馆屋顶-自行车与IBN版/LabMem008-Amane-Suzuha-RadioKaikan-BikeIBN-渲染图.png" alt="008 阿万音铃羽收藏卡渲染图" width="360"> |
+
 ## 卡片与文件
 
 | 编号 | 角色 | 设计版本 | 文件 |
