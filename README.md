@@ -4,7 +4,7 @@
 
 ## 牧濑红莉栖渲染图
 
-<img src="./004-牧濑红莉栖-背面四项文字对齐版/LabMem004-Makise-Kurisu-SERN-HeaderGrid-渲染图.png" alt="牧濑红莉栖收藏卡正反面渲染图" width="420">
+<img src="https://raw.githubusercontent.com/daewaf/STEINS-GATE_PCB/main/assets/kurisu-preview.jpg" alt="牧濑红莉栖收藏卡正反面渲染图" width="420">
 
 [查看牧濑红莉栖渲染原图](./004-牧濑红莉栖-背面四项文字对齐版/LabMem004-Makise-Kurisu-SERN-HeaderGrid-渲染图.png)
 
